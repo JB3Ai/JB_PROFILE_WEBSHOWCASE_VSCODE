@@ -1,3 +1,56 @@
+# JB³ — Founder Portfolio Website
+
+**A React, TypeScript and Vite personal portfolio and project showcase associated with [jonoblackburn.com](https://jonoblackburn.com).** This repository is distinct from the JB³ corporate website at [jb3ai.com](https://jb3ai.com) and from the OS³ applications it describes.
+
+## What is in this repository
+
+The application routes declared in `src/App.tsx` include:
+
+- `/`: Home page, with founder and project content.
+- `/projects`: Projects page.
+- `/os`: OS-related page.
+- `/wishlist`: Wishlist / sponsorship page.
+
+Several older paths, including `/about`, `/jono` and `/current-projects`, redirect to home-page anchors. The router falls back to Home for unrecognised paths.
+
+Other notable files:
+
+- `src/pages/` and `src/sections/`: page and section components.
+- `public/`: static assets and web-related files, including `.htaccess`, `robots.txt` and `sitemap.xml`.
+- `PRODUCT-LINKS-MATRIX.md`, `pdf-link-matrix.md` and related CSV files: documentation and checks relating to PDF and product links.
+- `verify-headless-pdf-links.js`: repository script for link verification.
+- `vite.config.ts`: build configuration, including a short commit hash intended for build traceability.
+
+## Run locally
+
+Requires Node.js and npm. Install dependencies and start the development server:
+
+```bash
+npm install
+npm run dev
+```
+
+Other defined scripts:
+
+```bash
+npm run build
+npm run lint
+npm run preview
+```
+
+The build script performs a TypeScript project build followed by a Vite production build. No build, lint, live-site or deployment verification was performed for this README update.
+
+## Publication and maintenance
+
+The source includes static hosting assets and records of earlier routing, caching, SEO and mobile-performance work. **A historical deployment record is preserved below as a reference, not as a claim that every item remains active in production.** Confirm the live host's routing and publish workflow before updating [jonoblackburn.com](https://jonoblackburn.com). Never commit credentials or private visitor/client data.
+
+## Historical deployment and optimisation record
+
+The following material comes from the previous README and describes work dated **1 August 2026**. It has not been independently revalidated against the current deployment.
+
+<details>
+<summary>Show the original deployment record</summary>
+
 JB³ OS: Master Deployment & Optimization Record
 Date: August 1, 2026 Deployment: jonoblackburn.com (React/Tailwind/Framer Motion SPA)
 I. Infrastructure & Server Optimization
@@ -18,77 +71,11 @@ IV. Brand Posture & Copywriting
 •	Wishlist Redesign: Rebuilt the sponsorship page into a glassmorphic "Strategic Infrastructure & Sponsorships" portal with dynamic Framer Motion filtering, while preserving frictionless, recognizable payment gateway titles.
 •	Typographic Discipline: Purged all em-dashes across the site and codebase, replacing them with strict colons, commas, or standard formatting to maintain the high-end aesthetic.
 
+</details>
 
-# React + TypeScript + Vite
+## Related work
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+- [JB³ GitHub portfolio](https://github.com/JB3Ai/JB3Ai)
+- [Corporate website repository](https://github.com/JB3Ai/jb3ai_os3_WEBSITE) — a separate codebase.
 
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+The public-facing brand is **JB³**; **JB³Ai** is used for formal and official references.
